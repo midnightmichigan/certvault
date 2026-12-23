@@ -521,10 +521,61 @@
             <li>Vote on the roadmap — your categories first</li>
             <li>Founding-member badge on your account</li>
           </ul>
-          <a href="#waitlist" class="btn btn-teal">Claim a founding spot</a>
+          <a href="#founding" class="btn btn-teal">Reserve a founding spot — $29/mo locked</a>
         </div>
       </div>
-      <p class="price-note">Prices shown are the planned launch prices while CertVault is in validation. Founding spots are claimed in waitlist order.</p>
+      <p class="price-note">Founding reservations are taken in order for the first 50 sellers. No payment is collected on this page: your $29/mo founding rate is locked when you pay your first invoice, sent only when your beta account is activated.</p>
+    </div>
+  </section>
+
+  <!-- FOUNDING RESERVATION (paid-intent lead capture, shipped 2026-12-23) -->
+  <section id="founding">
+    <div class="wrap form-grid">
+      <div class="form-head" style="color:var(--text);">
+        <p class="kicker">Founding members — first 50</p>
+        <h2 style="color:var(--text);">Reserve your founding spot: $29/mo, locked for life.</h2>
+        <p style="color:var(--muted);">This is a reservation, not a charge. Here is exactly how it works:</p>
+        <ul style="margin-top:20px; list-style:none;">
+          <li style="padding:9px 0 9px 34px; position:relative;"><span style="position:absolute; left:8px; color:var(--teal-dark); font-weight:800;">1.</span> Reserve below with your store details — no card, no payment today.</li>
+          <li style="padding:9px 0 9px 34px; position:relative;"><span style="position:absolute; left:8px; color:var(--teal-dark); font-weight:800;">2.</span> We email you to confirm your spot and set up your beta vault around your real catalog.</li>
+          <li style="padding:9px 0 9px 34px; position:relative;"><span style="position:absolute; left:8px; color:var(--teal-dark); font-weight:800;">3.</span> Only when your account is activated do we send your first $29 invoice (PayPal). Paying it locks $29/mo for life; if you never pay, you owe nothing and the spot passes to the next seller.</li>
+          <li style="padding:9px 0 9px 34px; position:relative;"><span style="position:absolute; left:8px; color:var(--teal-dark); font-weight:800;">4.</span> Cancel anytime after that and export every document — your compliance records stay yours.</li>
+        </ul>
+        <p style="color:var(--muted); margin-top:16px;">Prefer to look first? <a href="app/index.html">Try the live app</a> or <a href="#gap-report">get the free gap report</a> — the reservation is for sellers who already know they want in.</p>
+      </div>
+      <div class="form-card" style="box-shadow:0 10px 30px rgba(14,34,51,.08); border:2px solid var(--teal);">
+        <h3>Reserve a founding spot</h3>
+        <p class="desc">$29/mo locked for life · first 50 sellers · no payment today</p>
+        <form action="https://formsubmit.co/1c091997c234a390cf773be5fd40f9b5" method="POST">
+          <input type="hidden" name="_subject" value="CertVault: FOUNDING RESERVATION ($29/mo locked)">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="offer" value="Founding member reservation - $29/mo locked for life, invoice on activation">
+          <input type="text" name="_honey" style="display:none">
+          <div class="field"><label for="fd-name">Name</label>
+            <input type="text" id="fd-name" name="name" required autocomplete="name" placeholder="Jane Seller"></div>
+          <div class="field"><label for="fd-email">Email (invoice + account setup go here)</label>
+            <input type="email" id="fd-email" name="email" required autocomplete="email" placeholder="jane@example.com"></div>
+          <div class="field"><label for="fd-store">Store / company</label>
+            <input type="text" id="fd-store" name="store" required placeholder="Brightline Goods LLC"></div>
+          <div class="field"><label for="fd-skus">Approximate SKU count</label>
+            <select id="fd-skus" name="approx_sku_count" required>
+              <option value="" disabled selected>Select a range</option>
+              <option value="1-10">1–10</option><option value="11-25">11–25</option>
+              <option value="26-100">26–100</option><option value="101-500">101–500</option>
+              <option value="500+">500+</option>
+            </select></div>
+          <div class="field"><label>Marketplace(s) you sell on</label>
+            <div class="checks">
+              <label class="check"><input type="checkbox" name="marketplace" value="Amazon"> Amazon</label>
+              <label class="check"><input type="checkbox" name="marketplace" value="Walmart"> Walmart</label>
+              <label class="check"><input type="checkbox" name="marketplace" value="TikTok Shop"> TikTok Shop</label>
+              <label class="check"><input type="checkbox" name="marketplace" value="Other"> Other</label>
+            </div></div>
+          <button type="submit" class="btn btn-teal">Reserve my founding spot — no payment today</button>
+          <p class="form-fine">No card collected. First $29 invoice (PayPal) is sent only when your beta account is activated; unpaid reservations simply expire. No spam, no selling your info.</p>
+        </form>
+      </div>
     </div>
   </section>
 
